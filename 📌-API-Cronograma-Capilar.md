@@ -1,3 +1,45 @@
+# 📑 Regra de Negócio — API Cronograma Capilar
+
+A **API Cronograma Capilar** foi desenvolvida para permitir o **acompanhamento personalizado dos cuidados com o cabelo**, seguindo o cronograma tradicional, de crescimento ou para cabelos cacheados/crespos.  
+
+## 🧩 Regras de Negócio
+
+1. **Registro de Usuário**
+   - O usuário deve se registrar informando:
+     - Nome de usuário  
+     - Senha  
+     - Tipo de cabelo (`3b`, `3c`, `4a`, `4b`, `4c`, `4d`)
+   - Não é permitido registrar usuários duplicados.
+
+2. **Autenticação**
+   - O **login é obrigatório** para acessar funcionalidades protegidas, como:
+     - Registro de logs  
+     - Consulta de histórico de tratamentos
+
+3. **Tratamentos Disponíveis**
+   - A API oferece três tipos de tratamento:
+     - 💧 **Hidratação** — Reposição de água e maciez dos fios  
+     - 🥥 **Nutrição** — Reposição de lipídios e controle de frizz  
+     - 🧬 **Reconstrução** — Reposição de proteínas e fortalecimento capilar  
+   - Cada tratamento possui **instruções e objetivos específicos**.
+
+4. **Consulta de Tratamentos**
+   - O usuário pode consultar os tratamentos e suas instruções.  
+   - É possível **filtrar por tipo de cronograma** (tradicional, crescimento ou cacheados/crespos).
+
+5. **Registro de Lavagem**
+   - O registro exige:
+     - Data da lavagem  
+     - Tipo de tratamento aplicado  
+     - (Opcional) Feedback textual sobre o resultado  
+   - Apenas **usuários autenticados** podem registrar e consultar seus próprios logs.
+
+6. **Segurança e Respostas da API**
+   - Todas as operações retornam **status codes apropriados** de sucesso ou erro, conforme a documentação **Swagger**.
+
+---
+
+Essas regras garantem **segurança**, **personalização** e **rastreabilidade** dos cuidados capilares, promovendo o uso correto dos tratamentos e o acompanhamento da evolução dos fios.
 
 
 ## 📝 Sobre o Projeto
