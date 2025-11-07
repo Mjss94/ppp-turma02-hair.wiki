@@ -1,4 +1,4 @@
-# 📌 API Cronograma Capilar – Wiki Visual
+
 
 ## 📝 Sobre o Projeto
 API REST para acompanhamento de **cronograma capilar**, permitindo registro de usuários, acompanhamento de tratamentos, registro de logs e feedbacks.  
