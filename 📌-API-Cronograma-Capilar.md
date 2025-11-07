@@ -85,7 +85,8 @@ ppp-turma02-hair/
 ├─ 📝 README.md
 └─ 🚫 .gitignore
 
----
+
+```
 
 ## 🚀 Funcionalidades
 
