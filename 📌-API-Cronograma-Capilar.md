@@ -130,18 +130,6 @@ ppp-turma02-hair/
 
 ```
 
-## 🚀 Funcionalidades
-
-| Funcionalidade | Status | Observações |
-|----------------|--------|-------------|
-| Registro/Login | ✅ | JWT integrado |
-| Listagem de tratamentos | ✅ | Por tipo e completo |
-| Registro/Listagem de logs | ✅ | Associado ao usuário |
-| Feedback do usuário | ⚪ | Planejado |
-| Documentação Swagger | ✅ | Local: `/docs` |
-| Testes Automatizados | ⚪ | auth, treatments, logs |
-| Testes Exploratório | ⚪ | Planejado |
-
 ---
 
 ## 📡 Endpoints Principais
